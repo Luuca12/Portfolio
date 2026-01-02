@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jaya Krishna | Portfolio</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="transition-colors duration-300">
+
+  <!-- Navbar -->
+<nav class="fixed w-full shadow z-50 nav-bg">
+  <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+
+    <!-- Left -->
+    <div class="font-semibold text-lg">
+      Jaya Krishna
+    </div>
+
+    <!-- Center -->
+    <div class="hidden md:block font-medium text-black-1000">
+      <h2>My Portfolio</h2>
+    </div>
+
+    <!-- Right -->
+    <div class="flex items-center space-x-6 text-sm">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+
+      <button id="themeToggle" class="border px-2 py-1 rounded">
+  🌙
+</button>
+
+    </div>
+
+  </div>
+</nav>
+
+</div>
+
+  <!-- Hero -->
+  <section class="pt-32 pb-20">
+    <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <p class="text-white-500">Hello, I'm</p>
+        <h2 class="text-4xl font-bold mt-2">Jaya Krishna</h2>
+        <p class="mt-4 text-white-600">
+          A passionate fresher developer building clean and practical web applications.
+        </p>
+        <a href="#contact" class="inline-block mt-6 bg-blue-600 text-white px-6 py-2 rounded">
+          Contact Me
+        </a>
+      </div>
+      
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="py-20">
+    <div class="max-w-5xl mx-auto px-6">
+      <h3 class="section-title">About Me</h3>
+      <p class="text-white-600 mt-4">
+        During my time at TCS, I was part of a dynamic team that delivered enterprise grade web applications for clients across various domains. My 9 months of experience not only strengthened my technical foundation but also taught me how to deliver value.<br>
+        <br>
+        Motivated BCA graduate (2024) from Visakhapatnam with hands-on experience in frontend (HTML5, Tailwind CSS, JavaScript) and backend basics (C#/.NET). I learn by building real projects like AI-powered smart blind sticks, responsive portfolios with contact forms, and AI-generated branding. Passionate about full-stack development, QA testing, and entrepreneurial tech ideas in food logistics & education.
+      </p>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="py-20">
+    <div class="max-w-5xl mx-auto px-6">
+      <h3 class="section-title">Skills</h3>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6 mt-6">
+        <div class="skill-box">HTML</div>
+        <div class="skill-box">CSS</div>
+        <div class="skill-box">Tailwind</div>
+        <div class="skill-box">JavaScript</div>
+        <div class="skill-box">Python</div>
+        <div class="skill-box">SQL</div>
+        <div class="skill-box">Git</div>
+        <div class="skill-box">GitHub</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="about" class="py-20">
+    <div class="max-w-5xl mx-auto px-6">
+      <h3 class="section-title">Projects</h3>
+      <div class="grid md:grid-cols-2 gap-8 mt-6">
+        <div class="project-card">
+          <h4>Hospital Management System</h4>
+          <p>Artificial intelligence and Machine learningeditOneTheme<br>
+Ulearn (Visakhapatnam : Onsite)<br>
+Feb 2024 to Apr 2024 (Part Time)<br>
+Hospital appointment Web application designed by using AI and Python with Machine learning. By integrating AI and Machine Learning with a user-first design approach, this application does more than manage appointments it redefines the healthcare experience. It reduces wait times, minimizes human errors, and helps doctors and hospitals focus on what truly matters: patient care.
+
+            Web-based system using HTML, CSS, Python and AI basics.</p>
+        </div>
+        <div class="project-card">
+          <h4>Java Full Stack DevelopmenteditOneTheme</h4>
+          <p>Adhoc Technologies (Visakhapatnam: Offsite)<br>
+Oct 2023 to Dec 2023 (Full Time)<br>
+AdHoc Technologies blends real-world training with mentorship-driven learning. Rather than focusing solely on theory, the course is built around practical skills, industry best practices, and project-based learning. Students work closely with experienced instructors and mentors who guide them through every stage of the development process, helping them build confidence and competence. Key Highlights: Front-End Skills: HTML5, CSS3, JavaScript, React or Angular Back-End Mastery: Core Java, Spring Boot, REST APIs Database Integration: MySQL, MongoDB Tools & DevOps: Git, Maven, Jenkins, Docker (as applicable) Project Work: End-to-end full stack application development with real use cases Career Support: Resume building, interview preparation, and job placement assistance This program is ideal for fresh graduates, career switchers, or anyone looking to build a strong foundation in full stack Java development..</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-20">
+<form id="contactForm" class="space-y-4 mt-6">
+  <input
+    type="text"
+    name="name"
+    placeholder="Your Name"
+    required
+  />
+
+  <input
+    type="email"
+    name="email"
+    placeholder="Your Email"
+    required
+  />
+
+  <textarea
+    name="message"
+    placeholder="Your Message"
+    required
+  ></textarea>
+
+  <button type="submit" id="sendBtn">
+    Send Message
+  </button>
+
+  <p id="status" class="text-sm mt-2"></p>
+</form>
+
+    </div>
+  </section>
+
+  <footer class="text-center py-6 text-sm text-white-500">
+    © 2026 Jaya Krishna
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
