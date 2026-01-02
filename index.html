@@ -47,7 +47,7 @@
 </div>
 
   <!-- Hero -->
-  <section class="pt-32 pb-20">
+  <section class="pt-32 pb-20 section hero-bg">
     <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-10 items-center">
       <div>
         <p class="text-white-500">Hello, I'm</p>
@@ -116,44 +116,52 @@ AdHoc Technologies blends real-world training with mentorship-driven learning. R
     </div>
   </section>
 
-  <!-- Contact -->
-  <section id="contact" class="py-20">
-<form id="contactForm" class="space-y-4 mt-6">
-  <input
-    type="text"
-    name="name"
-    placeholder="Your Name"
-    required
-  />
+ <!-- ================= CONTACT ================= -->
+<section id="contact" class="py-20 section">
+  <div class="max-w-lg mx-auto px-6">
+    <h3 class="section-title text-center mb-6">Contact Me</h3>
 
-  <input
-    type="email"
-    name="email"
-    placeholder="Your Email"
-    required
-  />
+    <form id="contactForm" class="space-y-5">
+      <input
+        type="text"
+        name="name"
+        placeholder="Your Name"
+        class="contact-input"
+        required
+      />
 
-  <textarea
-    name="message"
-    placeholder="Your Message"
-    required
-  ></textarea>
+      <input
+        type="email"
+        name="email"
+        placeholder="Your Email"
+        class="contact-input"
+        required
+      />
 
-  <button type="submit" id="sendBtn">
-    Send Message
-  </button>
+      <textarea
+        name="message"
+        placeholder="Your Message"
+        class="contact-textarea"
+        required
+      ></textarea>
 
-  <p id="status" class="text-sm mt-2"></p>
-</form>
+      <button type="submit" id="sendBtn" class="contact-btn">
+        Send Message
+      </button>
 
-    </div>
-  </section>
+      <p id="status" class="text-sm text-center"></p>
+    </form>
+  </div>
+</section>
 
-  <footer class="text-center py-6 text-sm text-white-500">
-    © 2026 Jaya Krishna
-  </footer>
+<!-- ================= FOOTER ================= -->
+<footer class="footer text-center py-6 text-sm">
+  © 2026 Jaya Krishna
+</footer>
 
-  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+<!-- EmailJS -->
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
 <script src="script.js"></script>
+<script src="https://unpkg.com/scrollreveal"></script>
 </body>
 </html>
